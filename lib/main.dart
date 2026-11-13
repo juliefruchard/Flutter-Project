@@ -74,16 +74,16 @@ class PetProfile {
 
 const _profiles = <PetProfile>[
   PetProfile(
-    id: 'oslo',
-    name: 'Oslo',
+    id: 'vic',
+    name: 'Vic',
     breed: 'Golden retriever',
     age: '2 ans',
     distanceKm: 4,
     kind: PetKind.dog,
-    photo: 'assets/animals/oslo.jpg',
+    photo: 'assets/animals/vic.jpg',
     description:
-        'Oslo adore les longues balades, les feuilles qui craquent et les gens qui prennent le temps. Il cherche un foyer doux où partager le quotidien.',
-    traits: ['Joueur', 'Sociable', 'Balades'],
+        'Vic adore les longues balades, les feuilles qui craquent et les gens qui prennent le temps. Elle cherche un foyer doux où partager le quotidien.',
+    traits: ['Joueuse', 'Sociable', 'Balades'],
   ),
   PetProfile(
     id: 'moka',
