@@ -33,7 +33,7 @@ class _PetMatchHomeState extends State<PetMatchHome> {
   String _kindFilter = 'Ma sélection';
   int _radiusKm = 25;
   int _deckIndex = 0;
-  HomeSection _section = HomeSection.explore;
+  HomeSection _section = HomeSection.animals;
   bool _isDragging = false;
   bool _isAnimatingOut = false;
   Offset _dragOffset = Offset.zero;
