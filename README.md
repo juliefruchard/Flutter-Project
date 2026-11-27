@@ -116,7 +116,6 @@ commande.
 - `backend/lib/src/` : routes et logique de l’API.
 - `backend/database/` : schéma PostgreSQL et données de démonstration.
 - `test/` et `backend/test/` : tests de l’application et du backend.
-- `docs/fiche-oral.md` : explications pour présenter le projet.
 
 Avant un déploiement public, il faudra notamment configurer HTTPS, remplacer
 les identifiants de développement, restreindre les origines autorisées et
